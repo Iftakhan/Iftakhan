@@ -20,6 +20,7 @@ I treat technology as a lever to rewrite reality. I build high-performance softw
 ![HTML5](https://img.shields.io/badge/HTML5-0E0F12?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-0E0F12?style=flat-square&logo=css3&logoColor=1572B6)
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-0E0F12?style=flat-square&logo=googlecloud&logoColor=4285F4)
+![AWS](https://img.shields.io/badge/AWS-0E0F12?style=flat-square&logo=amazonaws&logoColor=FF9900)
 
 ## How I work
 

@@ -7,7 +7,7 @@ I treat technology as a lever to rewrite reality. I build high-performance softw
 ## What I'm working on
 
 - **[Workfloow](https://www.workfloow.app/)** is a field-service app for on-site teams. It brings jobs, checklists, photos, reports and client sign-off into one place, so the office and the crew see the same thing in real time. I lead operations and engineering there.
-- **[Billfold](https://github.com/Iftakhan/billfold)** is a drag-and-drop invoice, estimate and quote maker that runs in your browser, with 12 templates and PDF export. [Try the live demo](https://iftakhan.github.io/billfold/).
+- **[Billfold](https://github.com/Iftakhan/billfold)** is a drag-and-drop invoice, estimate and quote maker that runs in your browser, with 13 templates and PDF export. [Try the live demo](https://iftakhan.github.io/billfold/).
 
 ## Tech I work with
 

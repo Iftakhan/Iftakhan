@@ -8,7 +8,7 @@ I treat technology as a lever to rewrite reality. I build high-performance softw
 
 - **[Workfloow](https://www.workfloow.app/)** is a field-service app for on-site teams. It brings jobs, checklists, photos, reports and client sign-off into one place, so the office and the crew see the same thing in real time. I lead operations and engineering there.
 - **[Billfold](https://github.com/Iftakhan/billfold)** is a drag-and-drop invoice, estimate and quote maker that runs in your browser, with 13 templates and PDF export. [Try the live demo](https://iftakhan.github.io/billfold/).
-- - **[Moneta](https://github.com/Iftakhan/Moneta)** is a personal finance app that runs in your browser. It tracks spending, builds a savings and investment plan for any country, and has a friendly advisor that guides you step by step. Your data never leaves your device. [Try the live demo](https://iftakhan.github.io/Moneta/).
+- **[Moneta](https://github.com/Iftakhan/Moneta)** is a personal finance app that runs in your browser. It tracks spending, builds a savings and investment plan for any country, and has a friendly advisor that guides you step by step. Your data never leaves your device. [Try the live demo](https://iftakhan.github.io/Moneta/).
 
 ## Tech I work with
 
